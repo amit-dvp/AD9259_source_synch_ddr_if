@@ -1,12 +1,12 @@
 
-# AD9259 ADC  source synchronous DDR interface (LVDS).
+# AD9259 ADC source synchronous DDR interface (LVDS).
 
 ---
 
 #### <mark>***Notes :*** 
 ***1. Works with 350MHz DDR clock.***
 
-***2. Based on  https://docs.amd.com/v/u/en-US/xapp524-serial-lvds-adc-interface*** 
+***2. Based on  [xapp524](https://docs.amd.com/v/u/en-US/xapp524-serial-lvds-adc-interface)*** 
 
 ---
 
@@ -14,8 +14,7 @@
 
 
 ### 1.1. **AD9259 ADC :** 
-Data sheet :
-     https://www.analog.com/en/products/ad9259.html 
+Data sheet : **[AD9259](https://www.analog.com/media/en/technical-documentation/data-sheets/ad9259.pdf)** 
 
 * AD9259 ADC is Quad, 14-Bit, 50 MSPS with Serial LVDS 1.8 outputs.
 
@@ -91,7 +90,7 @@ When clkin to ADC9259 is 50MHz and output resolution is 14bit (2-s complement) :
 Bit alignment calibration will be used to bring the sampling clock to the middle of data eye. There are 3 options to perform bit alignment :
 * <mark>**The first option**</mark> is to change position of the serial clock relative to serial data, and after it perform word alignment using FRAME_CLK from ADC as reference for bitslip operation, while do the same bitslip to all data inputs in each ISERDESE2 block.
 
-    This approach in done in xapp524 ( https://docs.amd.com/v/u/en-US/xapp524-serial-lvds-adc-interface ).
+    This approach in done in **[xapp524]( https://docs.amd.com/v/u/en-US/xapp524-serial-lvds-adc-interface)**.
 
     According to xapp524 the phase between clock output of BUFIO and DCLK input can be compensated using IDELAYE2 block and ISERDESE2 block.
 
