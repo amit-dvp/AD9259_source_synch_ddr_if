@@ -1,0 +1,11 @@
+# For Vivado generated folders
+*.runs/
+*.cache/
+*.hw/
+*.sim/
+*.gen/
+*.ip_user_files/
+.Xil/
+*.jou
+*.log
+*.str

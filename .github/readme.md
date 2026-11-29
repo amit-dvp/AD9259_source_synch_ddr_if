@@ -10,7 +10,7 @@
 
 ---
 
-## 1. Design considerations for AD9259 ADC interface.
+## 1. Design considerations.
 
 
 ### 1.1. **AD9259 ADC :** 
@@ -114,6 +114,9 @@ This design uses the second option to perfrom the calibration because it is most
 The desired test pattern output of AD9259 is set with SPI interface block in FPGA. Note that there are no exist any requirements on relation between SPI clock and device main clock.  
 
 
+## 2. Design microarchtecture.
 
+Note: in this design The ADC sample clock comes from the FPGA (PLL → BUFG → ODDR). For a 14-bit ADC this is the biggest risk to performance. Jitter on the sample clock directly limits SNR, and that gets worse at higher analog input frequencies. A clock from an FPGA PLL typically has far more jitter than a dedicated low-jitter oscillator or clock chip. If the analog input is low-frequency, it may be acceptable. Otherwise, drive the ADC and FPGA from a clean clock source splitter. 
 
+![alt text](image-7.png)
 
