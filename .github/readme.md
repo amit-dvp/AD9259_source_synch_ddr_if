@@ -118,5 +118,6 @@ The desired test pattern output of AD9259 is set with SPI interface block in FPG
 
 Note: in this design The ADC sample clock comes from the FPGA (PLL → BUFG → ODDR). For a 14-bit ADC this is the biggest risk to performance. Jitter on the sample clock directly limits SNR, and that gets worse at higher analog input frequencies. A clock from an FPGA PLL typically has far more jitter than a dedicated low-jitter oscillator or clock chip. If the analog input is low-frequency, it may be acceptable. Otherwise, drive the ADC and FPGA from a clean clock source splitter. 
 
-![alt text](image-7.png)
+![alt text](image-2.png)
 
+.
